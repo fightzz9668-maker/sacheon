@@ -253,6 +253,19 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 .course-note p{margin:0;font-size:.92rem;color:var(--muted);max-width:60ch}
 .course-note strong{color:var(--teal)}
 
+/* 코스 가격표 메뉴판 이미지 */
+.menu-board{
+  margin:0 auto clamp(28px,4vw,44px);max-width:600px;
+  border-radius:var(--radius);border:1px solid var(--line);
+  background:var(--panel);box-shadow:var(--shadow-soft);overflow:hidden;
+}
+.menu-board picture{display:block}
+.menu-board img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--sand)}
+.menu-board figcaption{padding:18px 20px 20px;display:grid;gap:6px;border-top:1px solid var(--line-soft)}
+.menu-board figcaption strong{font-size:.98rem;color:var(--teal);letter-spacing:-0.02em}
+.menu-board figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
+@media (max-width:640px){.menu-board{max-width:100%}}
+
 /* ---------- Photos ---------- */
 .photo-card{
   margin:0;overflow:hidden;border-radius:16px;background:#fff;

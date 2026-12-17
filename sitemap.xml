@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://fightzz9668-maker.github.io/sacheon/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/sacheon/images/sacheon-romance-massage-menu.png</image:loc>
+      <image:title>사천 사천읍 로망스마사지 주간 야간 코스 가격표 메뉴판</image:title>
+      <image:caption>타이 관리·아로마 관리 60분·90분 주간·야간 요금 안내</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/sacheon/images/real-lobby.jpg</image:loc>
+      <image:title>로망스마사지 사천읍 매장 상담 데스크와 대기 소파</image:title>
+      <image:caption>2층에 올라오면 데스크와 소파가 있는 대기 공간이 나옵니다</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/sacheon/images/real-room.jpg</image:loc>
+      <image:title>로망스마사지 관리실 내부 침구와 창가</image:title>
+      <image:caption>관리실마다 침구와 수건이 준비되어 있습니다</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/sacheon/images/real-hall.jpg</image:loc>
+      <image:title>로망스마사지 매장 복도와 관리실 문</image:title>
+      <image:caption>관리실은 복도를 따라 나뉘어 있습니다</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://fightzz9668-maker.github.io/sacheon/guide.html</loc>
