@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /sitemap.xml
+Allow: /
+
+Sitemap: https://fightzz9668-maker.github.io/sacheon/sitemap.xml
