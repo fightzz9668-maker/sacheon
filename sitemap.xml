@@ -7,6 +7,11 @@
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://fightzz9668-maker.github.io/sacheon/images/sacheon-romance-massage-welcome.png</image:loc>
+      <image:title>사천마사지 로망스마사지 안내 배너</image:title>
+      <image:caption>로망스마사지 사천읍 매장 안내 — 매일 12:00~05:00, 055-852-9865, 연중무휴</image:caption>
+    </image:image>
+    <image:image>
       <image:loc>https://fightzz9668-maker.github.io/sacheon/images/sacheon-romance-massage-menu.png</image:loc>
       <image:title>사천 사천읍 로망스마사지 주간 야간 코스 가격표 메뉴판</image:title>
       <image:caption>타이·아로마·크림 관리 60분·90분 주간·야간 요금 안내</image:caption>

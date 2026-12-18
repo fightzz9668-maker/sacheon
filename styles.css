@@ -266,6 +266,19 @@ svg{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-
 .menu-board figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
 @media (max-width:640px){.menu-board{max-width:100%}}
 
+/* ---------- Welcome banner ---------- */
+.welcome-banner{
+  margin:0 auto clamp(28px,4vw,44px);max-width:600px;
+  border-radius:var(--radius);border:1px solid var(--line);
+  background:var(--panel);box-shadow:var(--shadow-soft);overflow:hidden;
+}
+.welcome-banner picture{display:block}
+.welcome-banner img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:var(--sand)}
+.welcome-banner figcaption{padding:18px 20px 20px;display:grid;gap:6px;border-top:1px solid var(--line-soft)}
+.welcome-banner figcaption strong{font-size:.98rem;color:var(--teal);letter-spacing:-0.02em}
+.welcome-banner figcaption span{font-size:.86rem;color:var(--muted);line-height:1.65}
+@media (max-width:640px){.welcome-banner{max-width:100%}}
+
 /* ---------- Photos ---------- */
 .photo-card{
   margin:0;overflow:hidden;border-radius:16px;background:#fff;
